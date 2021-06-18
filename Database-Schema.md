@@ -1,7 +1,31 @@
 # Database Schema
-
+![](https://github.com/anthonym313/Vidcloud-A-SoundCloud-Clone/blob/main/database%20scheme%20vid%20cloud%201st%20draft.png?raw=true)
 ### `users`
+|  column name   | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| userName       | string    | not null, unique          |
+| email          | string    | not null, unique          |
+| hashedPassword | string    | not null                  |
+| created_at     | timestamp | not null                  |
+| updated-at     | timestamp | not null                  |
 
 ### `videos`
+|  column name   | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| userId         | string    | not null,                 |
+| title          | string    | not null,                 |
+| url            | string    | not null                  |
+| created_at     | timestamp | not null                  |
+| updated-at     | timestamp | not null                  |
 
 ### `comments`
+|  column name   | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| userId         | string    | not null,                 |
+| vidId          | string    | not null,                 |
+| body           | string    | not null                  |
+| created_at     | timestamp | not null                  |
+| updated-at     | timestamp | not null                  |
