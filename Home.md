@@ -8,3 +8,4 @@ Vidcloud, a [SoundCloud](https://soundcloud.com/) clone, is a website for creato
 List of product features.
 
 ## [User Stories](https://github.com/anthonym313/Vidcloud-A-SoundCloud-Clone/wiki/User-Stories)
+A list of user stories for each feature and their respective acceptance criteria.
