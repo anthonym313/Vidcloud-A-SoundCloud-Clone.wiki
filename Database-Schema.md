@@ -14,7 +14,7 @@
 |  column name   | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
-| userId         | string    | not null,                 |
+| userId         | string    | not null, foreign key     |
 | title          | string    | not null,                 |
 | url            | string    | not null                  |
 | created_at     | timestamp | not null                  |
@@ -24,8 +24,8 @@
 |  column name   | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
-| userId         | string    | not null,                 |
-| vidId          | string    | not null,                 |
+| userId         | string    | not null, foreign key     |
+| vidId          | string    | not null, foreign key     |
 | body           | string    | not null                  |
 | created_at     | timestamp | not null                  |
 | updated-at     | timestamp | not null                  |
