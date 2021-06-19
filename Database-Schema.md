@@ -1,5 +1,5 @@
 # Database Schema
-![](https://github.com/anthonym313/Vidcloud-A-SoundCloud-Clone/blob/main/database%20scheme%20vid%20cloud%201st%20draft.png?raw=true)
+![](https://github.com/anthonym313/Vidcloud-A-SoundCloud-Clone/blob/main/database%20scheme%20vid%20cloud%202nd%20draft.png?raw=true)
 ### `users`
 |  column name   | data type | details                   |
 |----------------|-----------|---------------------------|
