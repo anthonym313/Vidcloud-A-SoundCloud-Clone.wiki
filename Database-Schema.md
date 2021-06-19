@@ -6,7 +6,7 @@
 | id             | integer   | not null, primary key     |
 | userName       | string    | not null, unique          |
 | email          | string    | not null, unique          |
-| profilePi      | string    | not null,                 |
+| profilePic      | string    | not null,                |
 | hashedPassword | string    | not null                  |
 | created_at     | timestamp | not null                  |
 | updated-at     | timestamp | not null                  |
