@@ -19,6 +19,7 @@
 | url            | string    | not null                  |
 | created_at     | timestamp | not null                  |
 | updated-at     | timestamp | not null                  |
+* `userId` references `users` table
 
 ### `comments`
 |  column name   | data type | details                   |
@@ -29,3 +30,5 @@
 | body           | string    | not null                  |
 | created_at     | timestamp | not null                  |
 | updated-at     | timestamp | not null                  |
+* `userId` references `users` table
+* `vidId` references `videos` table
