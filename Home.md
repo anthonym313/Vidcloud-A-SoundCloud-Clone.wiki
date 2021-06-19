@@ -10,3 +10,11 @@ List of product features.
 ## [User Stories](https://github.com/anthonym313/Vidcloud-A-SoundCloud-Clone/wiki/User-Stories)
 A list of user stories for each feature and their respective acceptance criteria.
 
+## [Database Schema](https://github.com/anthonym313/Vidcloud-A-SoundCloud-Clone/wiki/Database-Schema)
+Schema of the PostgresQL database.
+
+## API Documentation
+API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend.
+
+## FrontEnd Routes
+Routes that return an HTML page that the user can interact with.
