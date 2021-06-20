@@ -1,4 +1,4 @@
-# User Stories
+# Vidcloud User Stories
 ## Users
 
 ### Signup
@@ -34,3 +34,34 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to the home page.
       * So that I can easily log out to keep my information secure.
+
+## Vidcloud
+
+### Search
+* As a logged in or logged out user, I want to be able to search for a video by name.
+  * When I am on any page:
+    * I can search for a video of interest using a string
+      * So that see a list of videos that match the search
+      * or see a "no videos found" page if the search returns empty
+
+### Viewing Videos
+* As a logged in or logged out user I want to be able to view a specific video.
+  * When I am on the `/videos/:id` page:
+    * I can view a video
+    * I can view the videos comments  
+      * So that I can make a comment
+      * So that I can edit a previous comment
+      
+### Profile Page
+* As a logged in user, I want to be able to view my videos that I have added and have the ability to delete them.
+ * When I'm on the `user/:id` page:
+   * I can see all the videos that I have uploaded
+     * So that I can view, or delete them.
+   * I can upload a video
+   * I can click on any video in my playlists
+     * So that I can be taken to the video's page (`videos/:id`)
+   * I can upload a profile picture
+   * I can update my profile picture
+
+
+
