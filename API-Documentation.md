@@ -9,6 +9,12 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Videos
 * A logged in user may delete one of their own videos, removing it from the list of videos in their playlist without causing a refresh/redirect.
-  * `DELETE /api/users/:id/`
+  * `DELETE /api/users/:id`
 * A logged in user may upload a video to their librray without causing a refresh/redirect
-  * `POST /api/users/:id/`
+  * `POST /api/users/:id`
+
+## Users
+* A logged in user may upload a profile picture.
+  * `POST /api/users/:id`
+* A logged in user may update a profile picture.
+  * `PUT /api/users/:id`
