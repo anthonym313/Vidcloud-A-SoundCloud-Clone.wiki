@@ -16,5 +16,5 @@ Schema of the PostgresQL database.
 ## [API Documentation](https://github.com/anthonym313/Vidcloud-A-SoundCloud-Clone/wiki/API-Documentation)
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend.
 
-## FrontEnd Routes
+## [FrontEnd Routes](https://github.com/anthonym313/Vidcloud-A-SoundCloud-Clone/wiki/Frontend-Routes)
 Routes that return an HTML page that the user can interact with.
