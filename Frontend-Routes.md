@@ -12,3 +12,7 @@ This page displays a sign in button, 'Create account button' and logo on the nav
 ## `/users/:id`
 This page displays the logged in users profile, which includes their uploaded videos, the navbar bar, search feature. On the page is a button that allows a user to upload a video.
 * ``
+
+## `videos/:id`
+
+## `videos/:id/comments`
